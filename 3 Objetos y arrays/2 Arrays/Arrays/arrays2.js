@@ -290,3 +290,56 @@ console.log(sumaHoras);
 // el reduce asi concatena.
 let cursos = lenguajeProg.reduce((acumulador,valor) => acumulador +" "+ valor.nombre,"");
 console.log(cursos);
+
+
+// ARRAY DE FUNCIONES 
+let arrayFunciones = [
+    () => console.log("Primera funcion"),
+    () => console.log("Segunda funcion"),
+    () => console.log("Tercera funcion"),
+    () => console.log("Cuarta funcion")
+];
+
+arrayFunciones.forEach(elemento => elemento());
+
+// OBJETO SET: es una coleccion especial: "conjunto de valores sin claves", donde cada valor puede aparecer SOLO una vez
+let repetidos = ["MADRID","SORIA","CUENCA","LOGROÑO","ZARAGOZA","MADRID","SORIA","CUENCA"];
+let sinRepetir = new Set (repetidos);//Para que no existan duplicados
+console.log(sinRepetir);
+console.log(sinRepetir.size);//para saver el numero de elementos que tiene como el lenght.
+
+// Convertir set a array
+// 1 forma
+let arrayDesdeSet = Array.from(sinRepetir); // asi luego se puede volver a tratar como un array
+console.log(arrayDesdeSet);
+// 2 forma 
+let arrayDesdeSet1 = [...sinRepetir];
+console.log(arrayDesdeSet1);
+
+sinRepetir.add("TERUEL");
+console.log(sinRepetir);
+sinRepetir.add("TERUEL ");// se trata como uno mas
+console.log(sinRepetir);
+
+// clear() elimina todos los elementos
+// sinRepetir.clear();
+// console.log(sinRepetir);
+
+// delete()
+sinRepetir.delete("MADRID");
+console.log(sinRepetir);
+
+// has(): para comprobar si existe y te devuelve true o false ------------****
+
+console.log(sinRepetir.has("SORIA"));
+
+// UNION
+let a = new Set( ['a','b','c']);
+let b = new Set( ['b','c','d']);
+
+let c = a.union(b);
+console.log(c);
+
+// Para insertar desde teclado
+let x = prompt("introduzca un numero");
+console.log(x);
