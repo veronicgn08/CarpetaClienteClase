@@ -181,7 +181,7 @@ console.log(wrapper.innerHTML);
 
 // Otra propiedad es outerHTML
 console.log(wrapper.outerHTML); // Modifica desde el padre.
-// wrapper.outerHTML = `<h2> nuevo HTML </h2>`;
+//wrapper.outerHTML = `<h2> nuevo HTML </h2>`;
 
 // text.Content es una propiedad que tienen los nodos de tipo elemento y es de tipo texto. SOLO ACEPTA TEXTO,  NO SE UTILIZA PARA HTML NI JS
 
